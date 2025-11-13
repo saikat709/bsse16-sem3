@@ -1,0 +1,3 @@
+This is file1.txt
+Unique ID: 20251111-0001
+Checksum: abcdef123456

@@ -1,0 +1,3 @@
+This is file8.txt
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sample placeholder text.

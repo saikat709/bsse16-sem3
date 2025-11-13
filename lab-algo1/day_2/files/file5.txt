@@ -1,0 +1,3 @@
+This is file5.txt
+A short example file created for the exercise.
+Line count: 3

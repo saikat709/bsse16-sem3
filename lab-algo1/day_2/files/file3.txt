@@ -1,0 +1,5 @@
+This is file12.txt
+Short shell snippet:
+ls -la
+pwd
+cat file1.txt
